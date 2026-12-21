@@ -19,8 +19,7 @@ This profile serves as a central hub for published books, companion repositories
 | Project | Resources |
 |---|---|
 | **Enterprise Modern Analytics Platform (EMAP)** | [Companion Repository](https://github.com/xtovadking/modern-analytics-engineering) · [Technical Validation](https://github.com/xtovadking/modern-analytics-engineering/blob/main/LIVE_VALIDATION.md) |
-
-Companion repositories provide implementation examples, configuration files, datasets, engineering tests, and supporting technical documentation where applicable.
+| **Enterprise AI Automation Platform (EAAP)** | [Companion Repository](https://github.com/xtovadking/ai-automation-engineering) · [Companion Package v0.9.1](https://github.com/xtovadking/ai-automation-engineering/releases/tag/v0.9.1) · [Verification Results](https://github.com/xtovadking/ai-automation-engineering/actions/runs/50502266632) |
 
 ## Technical Focus
 
