@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**xtovadking/xtovadking** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Xto Vadking
 
-Here are some ideas to get you started:
+**Technical Author | Data Engineering | Artificial Intelligence | Software Architecture**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my official GitHub profile. My work focuses on practical technical publishing, modern system architecture, open-source technologies, and hands-on engineering implementation.
+
+This profile serves as a central hub for published books, companion repositories, source code, engineering projects, and technical learning resources.
+
+## Published Books
+
+| Book | Amazon Editions |
+|---|---|
+| **Modern Analytics Engineering** | [Kindle](https://www.amazon.com/dp/B0HX2PKW4M) · [Paperback](https://www.amazon.com/dp/B0HX2YSJG3) · [Hardcover](https://www.amazon.com/dp/B0HX34R6RQ) |
+| **AI Automation Engineering** | [Kindle](https://www.amazon.com/dp/B0HWX5B2L4) · [Paperback](https://www.amazon.com/dp/B0HWX4S8ZK) · [Hardcover](https://www.amazon.com/dp/B0HWX547M4) |
+
+## Official Companion Repositories
+
+| Project | Resources |
+|---|---|
+| **Enterprise Modern Analytics Platform (EMAP)** | [Companion Repository](https://github.com/xtovadking/modern-analytics-engineering) · [Technical Validation](https://github.com/xtovadking/modern-analytics-engineering/blob/main/LIVE_VALIDATION.md) |
+
+Companion repositories provide implementation examples, configuration files, datasets, engineering tests, and supporting technical documentation where applicable.
+
+## Technical Focus
+
+- Data engineering and modern analytics platforms
+- Artificial intelligence and intelligent automation
+- Agentic AI and workflow orchestration
+- Distributed systems and software architecture
+- Database engineering and data infrastructure
+- Cloud-native and open-source technologies
+- System security, governance, and reliability
+- Engineering validation and observability
+
+## Publishing Philosophy
+
+My publishing approach emphasizes practical implementation, coherent system architecture, reproducible examples, and technical accuracy.
+
+The objective is to bridge the gap between theoretical knowledge and practical engineering through structured learning, integrated projects, documented experiments, and transparent reporting of implementation capabilities and limitations.
+
+## Reader Support
+
+For technical questions, reproducible errors, or suggestions regarding companion resources, please use the Issues section of the relevant repository.
+
+When reporting an issue, include the relevant chapter, environment, commands executed, and sanitized error output.
+
+---
+
+**Xto Vadking — Engineering knowledge through practical implementation.**
