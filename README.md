@@ -13,6 +13,7 @@ This profile serves as a central hub for published books, companion repositories
 |---|---|
 | **Modern Analytics Engineering** | [Kindle](https://www.amazon.com/dp/B0HX2PKW4M) · [Paperback](https://www.amazon.com/dp/B0HX2YSJG3) · [Hardcover](https://www.amazon.com/dp/B0HX34R6RQ) |
 | **AI Automation Engineering** | [Kindle](https://www.amazon.com/dp/B0HWX5B2L4) · [Paperback](https://www.amazon.com/dp/B0HWX4S8ZK) · [Hardcover](https://www.amazon.com/dp/B0HWX547M4) |
+| **DuckDB Engineering** | [Kindle](https://www.amazon.com/dp/B0HXW9XDJQ) · [Paperback](https://www.amazon.com/dp/B0HXWC6RSK) · [Hardcover](https://www.amazon.com/dp/B0HXWL2C14) |
 
 ## Official Companion Repositories
 
@@ -20,6 +21,7 @@ This profile serves as a central hub for published books, companion repositories
 |---|---|
 | **Enterprise Modern Analytics Platform (EMAP)** | [Companion Repository](https://github.com/xtovadking/modern-analytics-engineering) · [Technical Validation](https://github.com/xtovadking/modern-analytics-engineering/blob/main/LIVE_VALIDATION.md) |
 | **Enterprise AI Automation Platform (EAAP)** | [Companion Repository](https://github.com/xtovadking/ai-automation-engineering) · [Companion Package v0.9.1](https://github.com/xtovadking/ai-automation-engineering/releases/tag/v0.9.1) · [Verification Results](https://github.com/xtovadking/ai-automation-engineering/actions/runs/50502266632) |
+| **Enterprise DuckDB Analytics Platform (EDAP)** | [Companion Repository](https://github.com/xtovadking/duckdb-engineering) · [Companion Package v1.0.0](https://github.com/xtovadking/duckdb-engineering/releases/tag/v1.0.0) · [Technical Validation](https://github.com/xtovadking/duckdb-engineering/blob/v1.0.0/VERIFICATION.md) |
 
 ## Technical Focus
 
