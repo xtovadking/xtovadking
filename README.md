@@ -7,6 +7,14 @@ Welcome to my official GitHub profile. My work focuses on practical technical pu
 
 This profile serves as a central hub for published books, companion repositories, source code, engineering projects, and technical learning resources.
 
+## XTOV Commercial AI Agent Skills
+
+**[XTOV Automation Workflow Architect](https://www.agensi.io/skills/xtov-automation-workflow-architect)** is available on Agensi as a separate paid AI agent skill. It helps automation engineers and builders turn business processes into structured workflow blueprints, platform mappings for n8n, Make, Zapier, Python and MCP, approval controls, failure-recovery plans, and acceptance tests.
+
+The skill is intended for design and validation, not automatic deployment or live execution. It is optional and separate from the book companion resources below.
+
+[View the skill and its public example](https://www.agensi.io/skills/xtov-automation-workflow-architect) · [Browse XTOV on Agensi](https://www.agensi.io/creators/xtovadking)
+
 ## Published Books
 
 | Book | Amazon Editions |
