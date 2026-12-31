@@ -9,7 +9,11 @@ This profile serves as a central hub for published books, companion repositories
 
 ## XTOV Engineering Newsletter
 
-**[Subscribe for free](https://xtov-engineering.kit.com/newsletter)** — a weekly newsletter on practical AI engineering, intelligent automation, data engineering, technical resources, and XTOV book and product updates.
+**Build Better AI Systems.**
+
+A free weekly newsletter covering practical AI engineering, intelligent automation, data engineering, AI agents and production-ready systems.
+
+**[Subscribe for free](https://xtov-engineering.kit.com/newsletter)** · [Visit the newsletter website](https://xtov-engineering.kit.com/profile)
 
 ## XTOV Commercial AI Agent Skills
 
