@@ -7,6 +7,10 @@ Welcome to my official GitHub profile. My work focuses on practical technical pu
 
 This profile serves as a central hub for published books, companion repositories, source code, engineering projects, and technical learning resources.
 
+## XTOV Engineering Newsletter
+
+**[Subscribe for free](https://xtov-engineering.kit.com/newsletter)** — a weekly newsletter on practical AI engineering, intelligent automation, data engineering, technical resources, and XTOV book and product updates.
+
 ## XTOV Commercial AI Agent Skills
 
 **[XTOV Automation Workflow Architect](https://www.agensi.io/skills/xtov-automation-workflow-architect)** is available on Agensi as a separate paid AI agent skill. It helps automation engineers and builders turn business processes into structured workflow blueprints, platform mappings for n8n, Make, Zapier, Python and MCP, approval controls, failure-recovery plans, and acceptance tests.
